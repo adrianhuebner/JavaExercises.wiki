@@ -21,9 +21,19 @@ import java.util.ArrayList;
 
 public class Main {
     public static void main(String[] args){
+        Integer myIntValue
         ArrayList<Integer> intArrayList = new ArrayList<Integer>();
         for (int i = 0; i < 10; i++)
             intArrayList.add(Integer.valueOf(i));
+
+        ArrayList<Double> myDoubleValue = new ArrayList<Double>();
+        for(double dbl = 0.0; dbl <= 10.0; dbl += 0.5){
+            myDoubleValues.add(Double.valueOf(dbl));
+        }
+        for(int i = 0; i < myDoubleValue.size(); i++){
+            double value = myDoubleValue.get(i).doubleValue();
+            System.out.println(i + " -> " + value);
+        }
     }
 }
 ```
